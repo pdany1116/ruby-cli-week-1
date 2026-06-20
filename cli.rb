@@ -1,4 +1,5 @@
 #!/opt/homebrew/opt/ruby/bin/ruby
+# frozen_string_literal: true
 
 require './lib/program'
 

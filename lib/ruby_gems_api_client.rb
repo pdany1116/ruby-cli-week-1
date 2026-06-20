@@ -1,3 +1,4 @@
+# frozen_string_literal: true
 
 require './lib/gem_data'
 
@@ -10,6 +11,6 @@ class RubyGemsApiClient
     response = @http_client.get("https://rubygems.org/api/v1/gems/#{gem_name}.json")
     json_response = JSON.parse(response.body)
 
-    GemData.new(json_response["name"], json_response["info"])
+    GemData.new(json_response['name'], json_response['info'])
   end
 end
